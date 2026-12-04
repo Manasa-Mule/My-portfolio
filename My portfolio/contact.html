@@ -1,0 +1,407 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Manasa Mule</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fc;
+            color: #263248;
+            padding: 60px 20px;
+        }
+
+        /* MAIN SECTION */
+
+        .contact {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* HEADING */
+
+        .heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .heading span {
+            color: #6655c7;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .heading h1 {
+            font-size: 38px;
+            color: #172554;
+            margin: 12px 0;
+        }
+
+        .heading p {
+            color: #778198;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* TWO COLUMN LAYOUT */
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            align-items: start;
+        }
+
+        /* CONTACT INFORMATION */
+
+        .contact-info {
+            background: #172554;
+            color: white;
+            padding: 35px;
+            border-radius: 18px;
+        }
+
+        .contact-info h2 {
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .contact-info > p {
+            color: #c5cee4;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin: 25px 0;
+        }
+
+        .info-item i {
+            width: 43px;
+            height: 43px;
+            background: #6655c7;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+
+        .info-item h3 {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .info-item a,
+        .info-item span {
+            color: #c5cee4;
+            text-decoration: none;
+            font-size: 14px;
+            word-break: break-word;
+        }
+
+        .info-item a:hover {
+            color: #a99aff;
+        }
+
+        /* RESUME BUTTON */
+
+        .resume-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 13px 22px;
+            background: #6655c7;
+            color: white;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .resume-btn:hover {
+            background: #8272e5;
+            transform: translateY(-3px);
+        }
+
+        /* CONTACT FORM */
+
+        .contact-form {
+            background: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(30, 41, 80, 0.06);
+            border: 1px solid #e6e9f2;
+        }
+
+        .contact-form h2 {
+            color: #172554;
+            font-size: 25px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: #263248;
+            margin-bottom: 9px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1.5px solid #e0e4ee;
+            border-radius: 9px;
+            outline: none;
+            font-size: 14px;
+            color: #263248;
+            background: #fafbfe;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #6655c7;
+            box-shadow: 0 0 0 3px rgba(102, 85, 199, 0.10);
+            background: white;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+        }
+
+        /* SEND BUTTON */
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 9px;
+            background: #6655c7;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #5141ad;
+            transform: translateY(-2px);
+        }
+
+        /* BOTTOM TEXT */
+
+        .bottom {
+            text-align: center;
+            color: #8992a5;
+            font-size: 13px;
+            margin-top: 40px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media screen and (max-width: 768px) {
+
+            body {
+                padding: 40px 15px;
+            }
+
+            .heading h1 {
+                font-size: 29px;
+            }
+
+            .heading p {
+                font-size: 14px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 25px 20px;
+            }
+
+            .contact-info h2,
+            .contact-form h2 {
+                font-size: 22px;
+            }
+
+            .info-item {
+                gap: 12px;
+            }
+
+            .info-item a,
+            .info-item span {
+                font-size: 13px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <section class="contact">
+
+        <!-- HEADING -->
+
+        <div class="heading">
+            <span>Get In Touch</span>
+            <h1>Let's Connect</h1>
+
+            <p>
+                I'm always open to discussing new opportunities,
+                collaborations and interesting projects.
+                <br>
+                Feel free to reach out!
+            </p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- CONTACT DETAILS -->
+
+            <div class="contact-info">
+
+                <h2>Contact Information</h2>
+
+                <p>
+                    Have an opportunity or a project in mind?
+                    I'd love to hear from you.
+                </p>
+
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+
+                    <div>
+                        <h3>Email</h3>
+                        <a href="mailto:manasamule317@gmail.com">
+                            manasamule317@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+
+                    <div>
+                        <h3>Phone</h3>
+                        <a href="tel:+917702946919">
+                            +91 7702946919
+                        </a>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fab fa-linkedin-in"></i>
+
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/manasa-mule-740582378" target="_blank">
+                            Visit My LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fab fa-github"></i>
+
+                    <div>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/Manasa-Mule" target="_blank">
+                            Visit My GitHub Profile
+                        </a>
+                    </div>
+                </div>
+
+                <!-- RESUME DOWNLOAD -->
+
+                <a href="c:\Users\Manasa Mule\Downloads\MANASA_RESUME (1).pdf"
+                    class="resume-btn" download>
+                    <i class="fas fa-download"></i>
+                    Download Resume
+                </a>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form">
+
+                <h2>Send Me a Message</h2>
+
+                <form>
+
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text"
+                            placeholder="Enter subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Your Message</label>
+                        <textarea rows="5"
+                            placeholder="Write your message here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit">
+                        Send Message
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <div class="bottom">
+            © 2026 Manasa Mule | Designed with passion.
+        </div>
+
+    </section>
+
+</body>
+</html>
+```

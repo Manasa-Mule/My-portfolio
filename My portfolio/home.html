@@ -1,0 +1,615 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manasa Mule | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#10172b,#202b48,#34305a);
+    color:#ffffff;
+}
+
+/* NAVBAR */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#10172b;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav h2{
+    color:#a99bff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#70e1d0;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:65px 20px;
+}
+
+.profile{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid #a99bff;
+    object-fit:cover;
+    box-shadow:0 0 25px #8274d6;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-top:20px;
+}
+
+.hero h1 span{
+    color:#a99bff;
+}
+
+.tagline{
+    color:#c4cce0;
+    margin:12px auto;
+    max-width:650px;
+    font-size:16px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin:25px 0;
+}
+
+.cards span{
+    background:#293653;
+    border:1px solid #68749b;
+    padding:10px 18px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+.buttons{
+    margin-top:25px;
+}
+
+button{
+    padding:12px 28px;
+    border-radius:25px;
+    border:none;
+    margin:7px;
+    font-size:14px;
+    font-weight:600;
+    background:linear-gradient(90deg,#a99bff,#70e1d0);
+    color:#10172b;
+    cursor:pointer;
+}
+
+.outline{
+    background:transparent;
+    border:2px solid #70e1d0;
+    color:white;
+}
+
+/* COMMON SECTIONS */
+
+section{
+    padding:55px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:#a99bff;
+    font-size:28px;
+    margin-bottom:30px;
+}
+
+/* ABOUT */
+
+#about{
+    text-align:center;
+}
+
+#about p{
+    max-width:750px;
+    margin:12px auto;
+    line-height:1.8;
+    color:#d0d6e7;
+    font-size:15px;
+}
+
+/* SKILLS */
+
+.skill-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:#293653;
+    padding:15px 25px;
+    border-radius:12px;
+    border:1px solid #68749b;
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:translateY(-5px);
+    background:#45436d;
+}
+
+/* PROJECTS */
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.project{
+    background:#202c47;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #566384;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-5px);
+}
+
+.project h3{
+    color:#70e1d0;
+    margin-bottom:10px;
+}
+
+.project p{
+    color:#d0d6e7;
+    font-size:14px;
+    line-height:1.7;
+}
+
+/* INTERNSHIP */
+
+.info-card{
+    background:#202c47;
+    padding:22px;
+    border-radius:12px;
+    margin:15px auto;
+    max-width:750px;
+    border-left:4px solid #70e1d0;
+}
+
+.info-card h3{
+    color:#a99bff;
+    margin-bottom:8px;
+}
+
+.info-card p{
+    color:#d0d6e7;
+    line-height:1.7;
+    font-size:14px;
+}
+
+/* EDUCATION */
+
+.education{
+    max-width:750px;
+    margin:auto;
+}
+
+.education-item{
+    background:#202c47;
+    padding:20px;
+    margin:15px 0;
+    border-radius:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+}
+
+.education-item h3{
+    color:#70e1d0;
+    font-size:16px;
+}
+
+.education-item p{
+    color:#d0d6e7;
+    font-size:13px;
+    margin-top:5px;
+}
+
+.score{
+    color:#a99bff;
+    font-weight:bold;
+    white-space:nowrap;
+}
+
+/* CERTIFICATIONS */
+
+.cert{
+    max-width:750px;
+    margin:auto;
+}
+
+.cert p{
+    background:#293653;
+    padding:15px;
+    margin:12px 0;
+    border-radius:10px;
+    border-left:4px solid #a99bff;
+}
+
+/* CONTACT */
+
+#contact{
+    text-align:center;
+}
+
+#contact p{
+    margin:12px;
+    color:#d0d6e7;
+}
+
+#contact a{
+    color:#70e1d0;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:22px;
+    background:#10172b;
+    color:#aab4cc;
+    font-size:13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav a{
+        margin:5px;
+        font-size:12px;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    .profile{
+        width:145px;
+        height:145px;
+    }
+
+    .project-container{
+        grid-template-columns:1fr;
+    }
+
+    section{
+        padding:40px 6%;
+    }
+
+    .education-item{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <h2>Mule Manasa</h2>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <img src="my photo.jpg" class="profile" alt="Manasa Mule">
+
+    <h1>Hi, I'm <span>Manasa Mule</span></h1>
+
+    <p class="tagline">
+        Aspiring Software Engineer passionate about
+        technology, web development and building
+        meaningful digital solutions.
+    </p>
+
+    <div class="cards">
+        <span>B.Tech IT</span>
+        <span>CGPA: 8.89</span>
+        <span>2023 - 2027</span>
+    </div>
+
+    <div class="buttons">
+        <a href="#projects">
+            <button>View My Projects</button>
+        </a>
+
+        <a href="#contact">
+            <button class="outline">Contact Me</button>
+        </a>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+        I'm Manasa Mule, an Information Technology
+        undergraduate at Seshadri Rao Gudlavalleru
+        Engineering College.
+    </p>
+
+    <p>
+        I have a strong foundation in Java, Python,
+        SQL and web technologies. I enjoy learning
+        new technologies, exploring innovative ideas
+        and developing real-world applications.
+    </p>
+
+    <p>
+        My goal is to grow as a software professional
+        and contribute my skills to meaningful projects.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2 class="section-title">My Technical Skills</h2>
+
+    <div class="skill-container">
+
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">DBMS</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Git</div>
+        <div class="skill">VS Code</div>
+        <div class="skill">Communication</div>
+        <div class="skill">Team Collaboration</div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project">
+
+            <h3>AgriLink</h3>
+
+            <p><b>ML-Based Smart Agriculture Platform</b></p>
+
+            <p>
+                Developed an agriculture platform providing
+                crop prediction, disease detection, weather
+                insights and profit analysis.
+            </p>
+
+            <p><b>Technologies:</b> Python, Streamlit, ML</p>
+
+        </div>
+
+        <div class="project">
+
+            <h3>BookNest</h3>
+
+            <p><b>Online Book Management System</b></p>
+
+            <p>
+                Developed a full-stack web application
+                for exploring and managing books with
+                features to search, view and manage
+                book details.
+            </p>
+
+            <p><b>Technologies:</b> MERN Stack</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERNSHIPS -->
+
+<section id="internship">
+
+    <h2 class="section-title">Internship Experience</h2>
+
+    <div class="info-card">
+
+        <h3>SmartBridge - Full Stack Development Intern</h3>
+
+        <p>
+            Completed a structured internship focused on
+            frontend, backend, database integration and
+            application development.
+        </p>
+
+    </div>
+
+    <div class="info-card">
+
+        <h3>SmartBridge - AI/ML Intern</h3>
+
+        <p>
+            Worked on "A Comprehensive Measure of
+            Well-Being", applying Artificial Intelligence
+            and Machine Learning concepts.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="education">
+
+        <div class="education-item">
+
+            <div>
+                <h3>B.Tech - Information Technology</h3>
+                <p>Seshadri Rao Gudlavalleru Engineering College</p>
+                <p>2023 - 2027</p>
+            </div>
+
+            <div class="score">8.89 CGPA</div>
+
+        </div>
+
+        <div class="education-item">
+
+            <div>
+                <h3>Intermediate - MPC</h3>
+                <p>Narayana Junior College, Ongole</p>
+                <p>2021 - 2023</p>
+            </div>
+
+            <div class="score">87.8%</div>
+
+        </div>
+
+        <div class="education-item">
+
+            <div>
+                <h3>SSC</h3>
+                <p>Andhra High School, Ongole</p>
+                <p>2020 - 2021</p>
+            </div>
+
+            <div class="score">98.83%</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="cert">
+
+        <p>🏅 Salesforce Certified Agentforce Specialist</p>
+
+        <p>🏅 Full Stack Web Development - GeeksforGeeks</p>
+
+        <p>🏅 SmartBridge Full Stack Development Internship</p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p>I'm open to entry-level opportunities and learning experiences.</p>
+
+    <p>
+        📧 Email:
+        <a href="mailto:manasamule317@gmail.com">
+            manasamule317@gmail.com
+        </a>
+    </p>
+
+    <p>
+        📞 Phone:
+        <a href="tel:+917702946919">
+            +91 7702946919
+        </a>
+    </p>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Manasa Mule | Designed with passion 💜</p>
+
+</footer>
+
+</body>
+</html>

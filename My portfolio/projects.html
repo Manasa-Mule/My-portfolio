@@ -1,0 +1,392 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects & Experience | Manasa Mule</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f6fc;
+    color: #26324b;
+}
+
+.wrapper {
+    max-width: 1150px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+/* HEADING */
+
+.heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.heading h1 {
+    font-size: 36px;
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.line {
+    width: 65px;
+    height: 4px;
+    background: #8b7acb;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+    font-size: 25px;
+    color: #172554;
+    margin: 35px 0 22px;
+}
+
+/* EXPERIENCE GRID */
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.exp-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #e5e7f5;
+    box-shadow: 0 7px 22px rgba(23, 37, 84, 0.06);
+    transition: 0.3s;
+}
+
+.exp-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(23, 37, 84, 0.11);
+}
+
+.icon {
+    width: 52px;
+    height: 52px;
+    background: #eeebff;
+    color: #6254a5;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.exp-card h3 {
+    color: #172554;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.company {
+    color: #7667b5;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.exp-card p {
+    color: #64748b;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* PROJECTS */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #e5e7f5;
+    box-shadow: 0 7px 22px rgba(23, 37, 84, 0.06);
+    transition: 0.3s;
+}
+
+.project-icon {
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(135deg, #e9e5ff, #f3efff);
+    color: #6254a5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.badge {
+    display: inline-block;
+    background: #eeebff;
+    color: #6254a5;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    color: #172554;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.desc {
+    color: #64748b;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* TECHNOLOGY TAGS */
+
+.tags {
+    margin-bottom: 20px;
+}
+
+.tags span {
+    display: inline-block;
+    background: #f0effa;
+    color: #4c4c7c;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 4px 4px 4px 0;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 5px 5px 0 0;
+    transition: 0.3s;
+}
+
+.primary {
+    background: #293b70;
+    color: white;
+}
+
+.primary:hover {
+    background: #6254a5;
+}
+
+.outline {
+    border: 1px solid #7667b5;
+    color: #6254a5;
+}
+
+.outline:hover {
+    background: #eeebff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .experience-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h1 {
+        font-size: 29px;
+    }
+
+    .wrapper {
+        padding: 40px 18px;
+    }
+
+    .exp-card,
+    .project-card {
+        padding: 23px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <!-- MAIN HEADING -->
+
+    <div class="heading">
+        <h1>Projects & Experience</h1>
+        <div class="line"></div>
+        <p>My internship experience and practical projects</p>
+    </div>
+
+
+    <!-- EXPERIENCE SECTION -->
+
+    <h2 class="section-heading">Internship Experience</h2>
+
+    <div class="experience-grid">
+
+        <div class="exp-card">
+
+            <div class="icon">
+                <i class="fa-solid fa-code"></i>
+            </div>
+
+            <h3>Full Stack Development Intern</h3>
+
+            <div class="company">
+                SmartBridge
+            </div>
+
+            <p>
+                Gained practical exposure to full stack web development,
+                including frontend design, backend concepts, database
+                integration and application development through internship
+                training and project work.
+            </p>
+
+        </div>
+
+
+        <div class="exp-card">
+
+            <div class="icon">
+                <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <h3>AI & Machine Learning Intern</h3>
+
+            <div class="company">
+                SmartBridge
+            </div>
+
+            <p>
+                Worked on the project "A Comprehensive Measure of
+                Well-Being", exploring data processing, machine learning
+                concepts and the development of a web-based application.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- PROJECT SECTION -->
+
+    <h2 class="section-heading">My Projects</h2>
+
+    <div class="project-grid">
+
+        <!-- AGRILINK -->
+
+        <div class="project-card">
+
+            <div class="project-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <div class="badge">Featured Project</div>
+
+            <h3>AgriLink – Smart Agriculture Platform</h3>
+
+            <div class="desc">
+                An ML-based smart agriculture platform designed to
+                support farmers with crop prediction, plant disease
+                detection, weather insights and market profit analysis.
+                It also supports English and Telugu to improve
+                accessibility for farmers.
+            </div>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>Streamlit</span>
+                <span>Machine Learning</span>
+            </div>
+
+            <a href="https://github.com/Manasa-Mule/Agrilink.git"
+               target="_blank"
+               class="btn primary">
+               <i class="fa-brands fa-github"></i> View Code
+            </a>
+
+        </div>
+
+
+        <!-- BOOKNEST -->
+
+        <div class="project-card">
+
+            <div class="project-icon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+
+            <div class="badge">Web Development Project</div>
+
+            <h3>BookNest – Online Book Management System</h3>
+
+            <div class="desc">
+                A MERN stack-based web application that allows users
+                to search, view and manage book details through a
+                simple and user-friendly interface.
+            </div>
+
+            <div class="tags">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MongoDB</span>
+            </div>
+
+            <a href="https://github.com/Manasa-Mule/Booknest-Where-Stories-Nestle.git"
+               target="_blank"
+               class="btn primary">
+               <i class="fa-brands fa-github"></i> View Code
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+```

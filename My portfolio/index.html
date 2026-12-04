@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manasa Mule | Portfolio</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* BODY */
+
+body {
+    background: #f5f6fc;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg, #172554, #303c70);
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(23, 37, 84, 0.15);
+    z-index: 10;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: #c4b5fd;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 0;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: #c4b5fd;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c4b5fd;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HAMBURGER MENU */
+
+.menu {
+    display: none;
+    font-size: 27px;
+    cursor: pointer;
+    color: white;
+}
+
+/* IFRAME */
+
+iframe {
+    width: 100%;
+    height: calc(100vh - 70px);
+    border: none;
+    display: block;
+    background: #f5f6fc;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    header {
+        padding: 16px 5%;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        background: #172554;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 220px;
+        padding: 18px;
+        border-radius: 0 0 0 12px;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+    }
+
+    nav a {
+        width: 100%;
+        padding: 12px 5px;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    iframe {
+        height: calc(100vh - 65px);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        Manasa <span>Mule.</span>
+    </div>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
+
+    <!-- NAVIGATION -->
+
+    <nav id="nav">
+        <a href="Home.html" target="frame" onclick="closeMenu()">Home</a>
+        <a href="education.html" target="frame" onclick="closeMenu()">Education</a>
+        <a href="projects.html" target="frame" onclick="closeMenu()">Projects</a>
+        <a href="skill.html" target="frame" onclick="closeMenu()">Skills</a>
+        <a href="certificates.html" target="frame" onclick="closeMenu()">Certifications</a>
+        <a href="contact.html" target="frame" onclick="closeMenu()">Contact</a>
+        <a href="footer.html" target="frame" onclick="closeMenu()">Details</a>
+    </nav>
+
+</header>
+
+<!-- CONTENT FRAME -->
+
+<iframe name="frame" src="Home.html" title="Portfolio Content"></iframe>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function toggleMenu() {
+
+    let nav = document.getElementById("nav");
+
+    nav.style.display =
+        nav.style.display === "flex" ? "none" : "flex";
+}
+
+function closeMenu() {
+
+    if (window.innerWidth <= 900) {
+        document.getElementById("nav").style.display = "none";
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+```

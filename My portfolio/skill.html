@@ -1,0 +1,257 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills & Expertise</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #f5f6fc;
+    color: #202b45;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 25px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading h1 {
+    font-size: 36px;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #e5e7f5;
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(23, 37, 84, 0.10);
+}
+
+.section-title {
+    font-size: 21px;
+    font-weight: bold;
+    color: #172554;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e9e7ff;
+}
+
+.skill {
+    margin-bottom: 22px;
+}
+
+.skill-title {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.skill-title span {
+    color: #6366a8;
+    font-size: 13px;
+}
+
+.progress {
+    height: 9px;
+    background: #eceef7;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.tech {
+    background: linear-gradient(90deg, #6366a8, #8993d8);
+}
+
+.soft {
+    background: linear-gradient(90deg, #263d72, #6478b8);
+}
+
+.tools {
+    background: linear-gradient(90deg, #8b7acb, #b5a5e8);
+}
+
+@media(max-width: 768px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h1 {
+        font-size: 29px;
+    }
+
+    .card {
+        padding: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heading">
+        <h1>Skills & Expertise</h1>
+        <p>My technical knowledge and professional strengths</p>
+    </div>
+
+    <div class="skills-container">
+
+        <!-- Technical Skills -->
+        <div class="card">
+            <div class="section-title">💻 Technical Skills</div>
+
+            <div class="skill">
+                <div class="skill-title">Java <span>70%</span></div>
+                <div class="progress"><div class="bar tech" style="width:70%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">Python <span>70%</span></div>
+                <div class="progress"><div class="bar tech" style="width:70%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">SQL <span>60%</span></div>
+                <div class="progress"><div class="bar tech" style="width:60%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">HTML <span>75%</span></div>
+                <div class="progress"><div class="bar tech" style="width:75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">CSS <span>65%</span></div>
+                <div class="progress"><div class="bar tech" style="width:65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">DBMS <span>60%</span></div>
+                <div class="progress"><div class="bar tech" style="width:60%"></div></div>
+            </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="card">
+            <div class="section-title">🛠 Tools & Technologies</div>
+
+            <div class="skill">
+                <div class="skill-title">Git & GitHub <span>65%</span></div>
+                <div class="progress"><div class="bar tools" style="width:65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">VS Code <span>75%</span></div>
+                <div class="progress"><div class="bar tools" style="width:75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">ServiceNow <span>60%</span></div>
+                <div class="progress"><div class="bar tools" style="width:60%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">MySQL <span>60%</span></div>
+                <div class="progress"><div class="bar tools" style="width:60%"></div></div>
+            </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="card">
+            <div class="section-title">🤝 Soft Skills</div>
+
+            <div class="skill">
+                <div class="skill-title">Team Collaboration <span>85%</span></div>
+                <div class="progress"><div class="bar soft" style="width:85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">Communication <span>75%</span></div>
+                <div class="progress"><div class="bar soft" style="width:75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">Problem Solving <span>70%</span></div>
+                <div class="progress"><div class="bar soft" style="width:70%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">Time Management <span>80%</span></div>
+                <div class="progress"><div class="bar soft" style="width:80%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">Quick Learning <span>85%</span></div>
+                <div class="progress"><div class="bar soft" style="width:85%"></div></div>
+            </div>
+        </div>
+
+        <!-- Core Knowledge -->
+        <div class="card">
+            <div class="section-title">📚 Core Knowledge</div>
+
+            <div class="skill">
+                <div class="skill-title">Object-Oriented Programming <span>65%</span></div>
+                <div class="progress"><div class="bar tools" style="width:65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">Database Management <span>60%</span></div>
+                <div class="progress"><div class="bar tools" style="width:60%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-title">Web Development <span>65%</span></div>
+                <div class="progress"><div class="bar tools" style="width:65%"></div></div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
+```
