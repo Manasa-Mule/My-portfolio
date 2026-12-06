@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -98,6 +98,9 @@ body {
 .bar {
     height: 100%;
     border-radius: 20px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 1.4s ease;
 }
 
 .tech {
@@ -253,5 +256,42 @@ body {
 </div>
 
 </body>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    document.querySelectorAll(".skill").forEach(function(skill) {
+
+        let bar = skill.querySelector(".bar");
+        let percentage = skill.querySelector(".skill-title span");
+
+        let target = parseInt(percentage.textContent);
+
+        percentage.textContent = "0%";
+
+        let current = 0;
+        let duration = 1400;
+        let start = performance.now();
+
+        requestAnimationFrame(() => {
+            bar.style.transform = "scaleX(1)";
+        });
+
+        function countUp(time) {
+            let progress = Math.min((time - start) / duration, 1);
+
+            current = Math.floor(progress * target);
+            percentage.textContent = current + "%";
+
+            if (progress < 1) {
+                requestAnimationFrame(countUp);
+            }
+        }
+
+        requestAnimationFrame(countUp);
+
+    });
+
+});
+</script>
 </html>
 ```
